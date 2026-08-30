@@ -83,6 +83,7 @@ export default function HomePage() {
         user: user.email,
         created_at: new Date().toISOString(),
         is_ok: null,
+        retrieved_contexts: response.retrieved_contexts,
       }
 
       setHistory((prev) => [...prev.slice(0, -1), newItem])

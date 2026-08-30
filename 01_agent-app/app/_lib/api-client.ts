@@ -34,6 +34,7 @@ export interface HistoryItem {
   user: string | null
   created_at: string
   is_ok: boolean | null
+  retrieved_contexts?: string[]
 }
 
 export function getHistory(sessionId: string, token: string): Promise<HistoryItem[]> {
@@ -51,6 +52,7 @@ export interface ChatResponse {
   answer: string
   session_id: string
   trace_id: string
+  retrieved_contexts?: string[]
 }
 
 export function sendMessage(request: ChatRequest, token: string): Promise<ChatResponse> {
